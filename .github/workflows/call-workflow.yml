@@ -8,7 +8,7 @@ jobs:
     uses: ./.github/workflows/reusable.yml
 
     with:
-      name: "Hemanth"
+      name: "RK"
 
     secrets:
       my_secret: ${{ secrets.MY_SECRET }}
