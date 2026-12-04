@@ -1,1 +1,11 @@
 
+name: reusable-workflow
+on: 
+ workflow_call
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: test-step
+        run: echo "Welcome to reusable workflow
