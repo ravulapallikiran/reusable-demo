@@ -1,4 +1,4 @@
-name: call reusable workflow
+name: call-workflow
 on:
   push:
 jobs:
